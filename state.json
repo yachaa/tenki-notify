@@ -1,11 +1,11 @@
 {
   "forecast:0": {
-    "code": 51,
+    "code": 53,
     "date": "2026-12-05",
     "gust": 17.6,
-    "pop": 67,
-    "psum": 0.6,
-    "tmax": 16.7,
+    "pop": 73,
+    "psum": 1.1,
+    "tmax": 17.0,
     "tmin": 5.1
   },
   "jmainfo:0": [],
