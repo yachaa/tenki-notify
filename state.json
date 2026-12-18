@@ -2,10 +2,10 @@
   "forecast:0": {
     "code": 2,
     "date": "2026-12-18",
-    "gust": 55.8,
+    "gust": 58.0,
     "pop": 2,
     "psum": 0.0,
-    "tmax": 14.0,
+    "tmax": 13.0,
     "tmin": 7.4
   },
   "jmainfo:0": [],
