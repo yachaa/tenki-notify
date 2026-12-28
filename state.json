@@ -3,10 +3,10 @@
     "code": 1,
     "date": "2026-12-28",
     "gust": 14.8,
-    "pop": 2,
+    "pop": 0,
     "psum": 0.0,
-    "tmax": 7.5,
-    "tmin": -2.1
+    "tmax": 7.7,
+    "tmin": -1.9
   },
   "jmainfo:0": [],
   "morning_sent:0": "2026-10-12",
