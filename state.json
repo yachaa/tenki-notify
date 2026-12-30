@@ -1,12 +1,12 @@
 {
   "forecast:0": {
-    "code": 51,
-    "date": "2026-12-29",
-    "gust": 45.4,
-    "pop": 73,
-    "psum": 0.1,
-    "tmax": 8.9,
-    "tmin": 2.1
+    "code": 2,
+    "date": "2026-12-30",
+    "gust": 27.7,
+    "pop": 39,
+    "psum": 0.0,
+    "tmax": 9.5,
+    "tmin": 0.6
   },
   "jmainfo:0": [],
   "morning_sent:0": "2026-10-12",
